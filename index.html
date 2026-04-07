@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tornado Center — Community Management i aktywizacja społeczności</title>
+  <meta name="description" content="Tornado Center wspiera serwery społecznościowe i projekty online w komunikacji, aktywizacji użytkowników oraz budowaniu hype'u." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg">
+    <div class="liquid liquid-a"></div>
+    <div class="liquid liquid-b"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header class="topbar glass">
+    <a href="#hero" class="brand">
+      <span class="brand-mark">TC</span>
+      <span>
+        <strong>Tornado Center</strong>
+        <small>Community management premium</small>
+      </span>
+    </a>
+
+    <nav class="nav desktop-nav">
+      <a href="#about">O nas</a>
+      <a href="#packages">Pakiety</a>
+      <a href="#why-us">Dlaczego my</a>
+      <a href="#community">Community</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="ghost-btn" data-open-auth="login">Zaloguj</button>
+      <button class="primary-btn" data-open-auth="register">Zarejestruj się</button>
+      <button class="menu-btn mobile-only" id="menuToggle" aria-label="Otwórz menu">☰</button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu glass hidden" id="mobileMenu">
+    <a href="#about">O nas</a>
+    <a href="#packages">Pakiety</a>
+    <a href="#why-us">Dlaczego my</a>
+    <a href="#community">Community</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Kontakt</a>
+    <button class="ghost-btn" data-open-auth="login">Zaloguj</button>
+    <button class="primary-btn" data-open-auth="register">Zarejestruj się</button>
+  </nav>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Nowoczesna obsługa społeczności online</span>
+        <h1>Budujemy społeczność. Utrzymujemy hype. Rozwijamy Twój serwer.</h1>
+        <p>
+          Tornado Center wspiera właścicieli serwerów społecznościowych, gamingowych i internetowych projektów
+          w organizacji, komunikacji, aktywizacji użytkowników oraz budowaniu realnego zaangażowania.
+        </p>
+        <div class="hero-cta">
+          <a href="#packages" class="primary-btn">Zobacz pakiety</a>
+          <a href="#contact" class="ghost-btn">Skontaktuj się z nami</a>
+          <button class="glass-btn" data-open-auth="register">Zarejestruj się</button>
+        </div>
+
+        <div class="hero-stats">
+          <article class="metric glass">
+            <strong>3 pakiety</strong>
+            <span>dla różnych etapów rozwoju community</span>
+          </article>
+          <article class="metric glass">
+            <strong>24/7 vibe</strong>
+            <span>komunikacja, aktywizacja i moderacja procesu</span>
+          </article>
+          <article class="metric glass">
+            <strong>Role-based</strong>
+            <span>klient, admin, super admin i panel zamówień</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-visual glass">
+        <div class="dashboard-mini">
+          <div class="mini-top">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          </div>
+          <div class="mini-panel">
+            <div class="mini-card active">
+              <h3>Aktywność community</h3>
+              <p>Stały rytm komunikacji, eventów i ogłoszeń.</p>
+            </div>
+            <div class="mini-chart">
+              <span style="height: 40%"></span>
+              <span style="height: 58%"></span>
+              <span style="height: 52%"></span>
+              <span style="height: 74%"></span>
+              <span style="height: 90%"></span>
+            </div>
+            <div class="status-pills">
+              <span>Nowe zamówienia</span>
+              <span>Plan aktywny</span>
+              <span>Kontakt premium</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <span class="eyebrow">O nas</span>
+        <h2>Tornado Center wspiera community, które ma rosnąć — nie tylko istnieć.</h2>
+        <p>
+          Zajmujemy się obsługą społeczności, tworzeniem ogłoszeń, organizacją eventów, komunikacją z użytkownikami
+          i aktywizacją odbiorców. Nasza oferta jest skierowana do właścicieli serwerów społecznościowych,
+          gamingowych oraz internetowych projektów, które potrzebują porządku, dynamiki i regularnego hype’u.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="glass card">
+          <h3>Komunikacja</h3>
+          <p>Profesjonalne ogłoszenia, lepsza spójność przekazu i większa czytelność dla społeczności.</p>
+        </article>
+        <article class="glass card">
+          <h3>Aktywizacja</h3>
+          <p>Eventy, plany aktywności i pomysły, które zachęcają użytkowników do powrotu na serwer.</p>
+        </article>
+        <article class="glass card">
+          <h3>Zaangażowanie</h3>
+          <p>Budujemy rytm działań, który realnie zwiększa aktywność oraz wizerunek Twojego projektu.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="section-heading center">
+        <span class="eyebrow">Pakiety usług</span>
+        <h2>Wybierz poziom wsparcia dopasowany do Twojej społeczności</h2>
+        <p>Po kliknięciu pakietu niezalogowany użytkownik przejdzie do rejestracji lub logowania, a zalogowany do panelu zamówień.</p>
+      </div>
+
+      <div class="package-grid">
+        <article class="package glass">
+          <div>
+            <span class="package-tag">Basic</span>
+            <h3>299 zł <small>/ miesiąc</small></h3>
+            <ul>
+              <li>Ogłoszenia doprecyzowane</li>
+              <li>Podstawowa obsługa społeczności</li>
+              <li>1 mały event w miesiącu</li>
+            </ul>
+          </div>
+          <button class="primary-btn package-select" data-package="Basic">Wybierz pakiet</button>
+        </article>
+
+        <article class="package glass featured">
+          <div>
+            <span class="package-tag">Standard</span>
+            <h3>599 zł <small>/ miesiąc</small></h3>
+            <ul>
+              <li>Pakiet ogłoszeń profesjonalnych do twojej społeczności</li>
+              <li>Rozszerzona obsługa społeczności</li>
+              <li>2 eventy miesięcznie</li>
+              <li>1 grafika do ogłoszenia gratis</li>
+            </ul>
+          </div>
+          <button class="primary-btn package-select" data-package="Standard">Wybierz pakiet</button>
+        </article>
+
+        <article class="package glass">
+          <div>
+            <span class="package-tag">Premium</span>
+            <h3>1199 zł <small>/ miesiąc</small></h3>
+            <ul>
+              <li>Pakiet ogłoszeń profesjonalnych do twojej społeczności</li>
+              <li>Pełna obsługa społeczności</li>
+              <li>Do 4 eventów miesięcznie</li>
+              <li>Priorytet realizacji</li>
+              <li>Plan aktywizacji społeczności</li>
+            </ul>
+          </div>
+          <button class="primary-btn package-select" data-package="Premium">Wybierz pakiet</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section panels-section" id="platform">
+      <div class="section-heading">
+        <span class="eyebrow">System klienta i obsługi</span>
+        <h2>To nie tylko wizytówka. To uporządkowany system zamówień, ról i komunikacji.</h2>
+      </div>
+
+      <div class="tabs glass">
+        <button class="tab-btn active" data-tab="orders">Panel zamówień</button>
+        <button class="tab-btn" data-tab="client">Panel klienta</button>
+        <button class="tab-btn" data-tab="admin">Panel administratora</button>
+        <button class="tab-btn" data-tab="superadmin">Panel super admina</button>
+      </div>
+
+      <div class="tab-panels">
+        <section class="tab-panel active glass" id="tab-orders">
+          <div class="panel-head">
+            <div>
+              <span class="eyebrow">Tylko po zalogowaniu</span>
+              <h3>Panel zamówień</h3>
+            </div>
+            <button class="primary-btn" data-open-auth="login">Zaloguj, aby zamówić</button>
+          </div>
+          <div class="panel-grid two-col">
+            <div class="order-form-preview">
+              <h4>Nowe zamówienie</h4>
+              <div class="fake-input">Pakiet: Standard</div>
+              <div class="fake-input">Nazwa serwera / projektu</div>
+              <div class="fake-input tall">Opis potrzeb społeczności</div>
+              <div class="fake-input tall">Dodatkowe informacje</div>
+              <div class="status-row">
+                <span class="badge">nowe</span>
+                <span class="badge warn">oczekuje na płatność</span>
+              </div>
+            </div>
+            <div>
+              <h4>Dostępne statusy</h4>
+              <div class="status-list">
+                <span>nowe</span>
+                <span>w trakcie realizacji</span>
+                <span>oczekuje na kontakt</span>
+                <span>zakończone</span>
+                <span>wstrzymane</span>
+                <span>oczekuje na płatność</span>
+                <span>zaległość płatnicza</span>
+                <span>wezwanie do zapłaty wysłane</span>
+              </div>
+              <p class="muted">Klient po zalogowaniu widzi historię zamówień, statusy realizacji, płatności i możliwość przedłużenia planu.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel glass" id="tab-client">
+          <div class="panel-head">
+            <div>
+              <span class="eyebrow">Dashboard klienta</span>
+              <h3>Prosty, czytelny panel z planem, płatnościami i pomocą</h3>
+            </div>
+          </div>
+
+          <div class="alert-banner danger">
+            Uwaga: wykryto zaległą płatność. Opłać usługę, aby plan pozostał aktywny. Status: <strong>wezwanie do zapłaty wysłane</strong>.
+          </div>
+
+          <div class="panel-grid three-col">
+            <article class="glass inner-card plan-box">
+              <span class="eyebrow">Mój plan</span>
+              <h4>Standard</h4>
+              <ul class="plan-list">
+                <li><span>Koszt miesięczny</span><strong>599 zł</strong></li>
+                <li><span>Status planu</span><strong>Wygasający</strong></li>
+                <li><span>Data końca planu</span><strong>30.04.2026</strong></li>
+                <li><span>Termin kolejnej płatności</span><strong>28.04.2026</strong></li>
+              </ul>
+              <button class="primary-btn">Przedłuż plan</button>
+            </article>
+            <article class="glass inner-card">
+              <h4>Moje konto</h4>
+              <p>Dane profilu, edycja konta, historia zamówień i szybki kontakt z obsługą.</p>
+              <div class="mini-actions">
+                <button class="ghost-btn">Edytuj profil</button>
+                <button class="ghost-btn">Pomoc / FAQ</button>
+              </div>
+            </article>
+            <article class="glass inner-card">
+              <h4>Aktywne zamówienia</h4>
+              <div class="mini-order">
+                <strong>Standard / Serwer Velocity</strong>
+                <span>Status: w trakcie realizacji</span>
+              </div>
+              <div class="mini-order">
+                <strong>Przedłużenie planu</strong>
+                <span>Status płatności: oczekuje na płatność</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="tab-panel glass" id="tab-admin">
+          <div class="panel-head">
+            <div>
+              <span class="eyebrow">Ograniczone uprawnienia</span>
+              <h3>Panel administratora</h3>
+            </div>
+          </div>
+          <div class="permission-layout">
+            <article class="glass inner-card">
+              <h4>Admin może</h4>
+              <ul>
+                <li>odpowiadać na wiadomości klientów</li>
+                <li>przeglądać zamówienia użytkowników</li>
+                <li>sprawdzać statusy zamówień</li>
+                <li>dodawać notatki wewnętrzne do zamówień</li>
+              </ul>
+            </article>
+            <article class="glass inner-card">
+              <h4>Admin nie może</h4>
+              <ul>
+                <li>widzieć adresów e-mail klientów</li>
+                <li>edytować pakietów i cen</li>
+                <li>zarządzać płatnościami i uprawnieniami</li>
+                <li>tworzyć administratorów lub usuwać użytkowników</li>
+              </ul>
+            </article>
+          </div>
+          <div class="masked-table glass inner-card">
+            <div class="row head"><span>Klient</span><span>E-mail</span><span>Zamówienie</span><span>Status</span></div>
+            <div class="row"><span>TC-1042</span><span>ukryto</span><span>Premium</span><span>w trakcie realizacji</span></div>
+            <div class="row"><span>TC-1051</span><span>ukryto</span><span>Standard</span><span>oczekuje na kontakt</span></div>
+          </div>
+        </section>
+
+        <section class="tab-panel glass" id="tab-superadmin">
+          <div class="panel-head">
+            <div>
+              <span class="eyebrow">Pełna kontrola systemu</span>
+              <h3>Panel super admina</h3>
+            </div>
+          </div>
+          <div class="super-grid">
+            <article class="glass inner-card">
+              <h4>Dashboard</h4>
+              <p>Pełny podgląd użytkowników, zamówień, płatności, logów i aktywności administratorów.</p>
+            </article>
+            <article class="glass inner-card">
+              <h4>Zarządzanie ofertą</h4>
+              <p>Dodawanie pakietów, zmiana cen, edycja FAQ i formularzy kontaktowych.</p>
+            </article>
+            <article class="glass inner-card">
+              <h4>Płatności i wezwania</h4>
+              <p>Zmiana statusów płatności, oznaczanie zaległości, wysyłanie wezwań do zapłaty.</p>
+            </article>
+            <article class="glass inner-card">
+              <h4>Administratorzy</h4>
+              <p>Tworzenie kont adminów, nadawanie uprawnień, blokady i pełen audyt działań.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section" id="why-us">
+      <div class="section-heading center">
+        <span class="eyebrow">Dlaczego my</span>
+        <h2>Skupiamy się na aktywności, porządku i profesjonalnym odbiorze Twojej społeczności</h2>
+      </div>
+      <div class="benefits-grid">
+        <article class="glass card"><h3>Zwiększanie aktywności</h3><p>Regularne działania, które pobudzają społeczność do interakcji.</p></article>
+        <article class="glass card"><h3>Profesjonalna komunikacja</h3><p>Ogłoszenia i kontakt prowadzone spójnie, estetycznie i skutecznie.</p></article>
+        <article class="glass card"><h3>Lepszy wizerunek serwera</h3><p>Marka wygląda na dopracowaną, aktywną i godną zaufania.</p></article>
+        <article class="glass card"><h3>Większe zaangażowanie</h3><p>Użytkownicy dostają powód, by wracać i uczestniczyć w projekcie.</p></article>
+        <article class="glass card"><h3>Regularne eventy</h3><p>Akcje i formaty dopasowane do charakteru community.</p></article>
+        <article class="glass card"><h3>Indywidualne podejście</h3><p>Plan działań oparty na potrzebach Twojej społeczności, nie na szablonie.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="community">
+      <div class="section-heading">
+        <span class="eyebrow">Forum / strefa społeczności</span>
+        <h2>Prosta przestrzeń do pytań, zgłoszeń i wymiany opinii</h2>
+        <p>W ramach platformy można udostępnić prosty moduł forum / community board do kontaktu z obsługą i społecznością.</p>
+      </div>
+      <div class="community-layout">
+        <article class="glass inner-card">
+          <h3>Co można robić?</h3>
+          <ul>
+            <li>zadawać pytania</li>
+            <li>zgłaszać problemy</li>
+            <li>wymieniać się opiniami</li>
+            <li>kontaktować się z obsługą</li>
+          </ul>
+        </article>
+        <article class="glass inner-card forum-preview">
+          <div class="forum-item">
+            <strong>Jak wygląda start współpracy?</strong>
+            <span>3 odpowiedzi · Obsługa</span>
+          </div>
+          <div class="forum-item">
+            <strong>Pomysł na aktywizację kanału eventów</strong>
+            <span>5 odpowiedzi · Community</span>
+          </div>
+          <div class="forum-item">
+            <strong>Zgłoszenie problemu z płatnością</strong>
+            <span>1 odpowiedź · Pomoc</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section support-section" id="support">
+      <div class="support-box glass">
+        <div>
+          <span class="eyebrow">Pomoc i obsługa klienta</span>
+          <h2>Wsparcie przed zakupem i po wdrożeniu</h2>
+          <p>Szybki kontakt, pomoc przy wyborze pakietu, odpowiedzi na pytania techniczne i opieka nad klientami po zakupie.</p>
+        </div>
+        <a href="#contact" class="primary-btn">Porozmawiaj z obsługą</a>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="section-heading center">
+        <span class="eyebrow">Opinie klientów</span>
+        <h2>Nowoczesne community potrzebuje sprawnego zaplecza</h2>
+      </div>
+      <div class="testimonial-grid">
+        <article class="glass testimonial">
+          <p>„Po wdrożeniu planu komunikacji aktywność na serwerze wzrosła, a ogłoszenia w końcu zaczęły wyglądać profesjonalnie.”</p>
+          <strong>Projekt gamingowy</strong>
+        </article>
+        <article class="glass testimonial">
+          <p>„Największy plus to porządek, regularność i realne zaangażowanie społeczności. Wszystko było czytelne i terminowe.”</p>
+          <strong>Właściciel community</strong>
+        </article>
+        <article class="glass testimonial">
+          <p>„Panel klienta i statusy płatności są proste, a kontakt z obsługą szybki. Całość wygląda jak premium usługa.”</p>
+          <strong>Projekt internetowy</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-heading center">
+        <span class="eyebrow">FAQ</span>
+        <h2>Najczęściej zadawane pytania</h2>
+      </div>
+      <div class="faq-list">
+        <details class="glass faq-item"><summary>Na czym polega obsługa społeczności?</summary><p>To prowadzenie komunikacji, tworzenie ogłoszeń, aktywizacja użytkowników i organizacja eventów wspierających rozwój community.</p></details>
+        <details class="glass faq-item"><summary>Czy mogę zmienić pakiet w trakcie współpracy?</summary><p>Tak, pakiet można zmienić lub przedłużyć z poziomu panelu klienta albo po kontakcie z obsługą.</p></details>
+        <details class="glass faq-item"><summary>Czy eventy są organizowane indywidualnie?</summary><p>Tak, zakres eventów zależy od wybranego pakietu i potrzeb społeczności.</p></details>
+        <details class="glass faq-item"><summary>Czy mogę zamówić dodatkowe grafiki?</summary><p>Tak, dodatkowe grafiki mogą być rozliczane osobno lub zawarte w szerszym zakresie współpracy.</p></details>
+        <details class="glass faq-item"><summary>Jak wygląda kontakt z obsługą?</summary><p>Przez formularz kontaktowy, panel klienta i moduł wiadomości w systemie.</p></details>
+        <details class="glass faq-item"><summary>Dla jakich serwerów przeznaczona jest oferta?</summary><p>Dla serwerów społecznościowych, gamingowych i innych projektów internetowych budujących aktywną społeczność.</p></details>
+        <details class="glass faq-item"><summary>Czy trzeba mieć konto, aby złożyć zamówienie?</summary><p>Tak. Panel zamówień jest dostępny wyłącznie dla zarejestrowanych i zalogowanych użytkowników.</p></details>
+        <details class="glass faq-item"><summary>Jak działa panel klienta?</summary><p>Pokazuje plan, płatności, historię zamówień, alerty oraz daje możliwość kontaktu i przedłużenia usługi.</p></details>
+        <details class="glass faq-item"><summary>Kto ma dostęp do moich danych?</summary><p>Klient ma dostęp do swoich danych. Zwykły admin ma dostęp ograniczony, bez podglądu adresów e-mail. Pełen dostęp ma wyłącznie super admin.</p></details>
+        <details class="glass faq-item"><summary>Jak wygląda płatność i przypomnienia o zaległościach?</summary><p>System pokazuje status płatności, zaległości oraz informację o aktywnym wezwaniu do zapłaty bezpośrednio w panelu użytkownika.</p></details>
+        <details class="glass faq-item"><summary>Jak przedłużyć plan?</summary><p>Jednym kliknięciem w sekcji „Mój plan” lub z poziomu panelu zamówień.</p></details>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="contact-layout">
+        <div class="section-heading">
+          <span class="eyebrow">Kontakt</span>
+          <h2>Powiedz nam, czego potrzebuje Twoja społeczność</h2>
+          <p>Wypełnij formularz, a wrócimy z propozycją współpracy i doborem pakietu.</p>
+        </div>
+        <form class="glass contact-form" id="contactForm">
+          <div class="field-grid">
+            <label><span>Imię</span><input type="text" name="name" required /></label>
+            <label><span>E-mail</span><input type="email" name="email" required /></label>
+          </div>
+          <label><span>Nazwa serwera / projektu</span><input type="text" name="project" required /></label>
+          <label><span>Temat</span><input type="text" name="subject" required /></label>
+          <label><span>Wiadomość</span><textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" class="primary-btn">Wyślij wiadomość</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer glass">
+    <div>
+      <strong>Tornado Center</strong>
+      <p>Community management, aktywizacja użytkowników i nowoczesna obsługa społeczności online.</p>
+    </div>
+    <div>
+      <h4>Skróty</h4>
+      <a href="#about">O nas</a>
+      <a href="#packages">Pakiety</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Kontakt</a>
+    </div>
+    <div>
+      <h4>Kontakt</h4>
+      <a href="mailto:kontakt@tornadocenter.pl">kontakt@tornadocenter.pl</a>
+      <a href="#">Discord / Social media</a>
+      <small>© 2026 Tornado Center. Wszelkie prawa zastrzeżone.</small>
+    </div>
+  </footer>
+
+  <aside class="auth-modal hidden" id="authModal" aria-hidden="true">
+    <div class="auth-backdrop" data-close-auth></div>
+    <div class="auth-card glass">
+      <button class="close-auth" data-close-auth>×</button>
+      <div class="auth-switcher">
+        <button class="auth-switch active" data-auth-tab="login">Logowanie</button>
+        <button class="auth-switch" data-auth-tab="register">Rejestracja</button>
+      </div>
+
+      <form id="loginForm" class="auth-form active">
+        <h3>Zaloguj się</h3>
+        <p class="muted">Demo kont: klient / admin / super admin są gotowe do testów.</p>
+        <label><span>Login</span><input type="text" name="username" required /></label>
+        <label><span>Hasło</span><input type="password" name="password" required /></label>
+        <button type="submit" class="primary-btn">Zaloguj</button>
+        <div class="demo-credentials">
+          <small>Klient: <strong>klient</strong> / hasło: <strong>demo123</strong></small>
+          <small>Admin: <strong>admin</strong> / hasło: <strong>demo123</strong></small>
+          <small>Super admin: <strong>superadmin</strong> / hasło: <strong>demo123</strong></small>
+        </div>
+      </form>
+
+      <form id="registerForm" class="auth-form">
+        <h3>Załóż konto</h3>
+        <label><span>Nazwa użytkownika</span><input type="text" name="username" required /></label>
+        <label><span>E-mail</span><input type="email" name="email" required /></label>
+        <label><span>Hasło</span><input type="password" name="password" required minlength="6" /></label>
+        <button type="submit" class="primary-btn">Utwórz konto</button>
+      </form>
+    </div>
+  </aside>
+
+  <aside class="dashboard-overlay hidden" id="dashboardOverlay">
+    <div class="dashboard-backdrop" data-close-dashboard></div>
+    <div class="dashboard-shell glass">
+      <div class="dashboard-sidebar">
+        <div>
+          <span class="eyebrow">Panel użytkownika</span>
+          <h3 id="dashboardRoleTitle">Dashboard</h3>
+          <p id="dashboardWelcome">Witaj.</p>
+        </div>
+        <nav id="dashboardNav"></nav>
+        <div class="dashboard-sidebar-actions">
+          <button class="ghost-btn" id="logoutBtn">Wyloguj</button>
+          <button class="ghost-btn" data-close-dashboard>Zamknij</button>
+        </div>
+      </div>
+      <div class="dashboard-content" id="dashboardContent"></div>
+    </div>
+  </aside>
+
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
